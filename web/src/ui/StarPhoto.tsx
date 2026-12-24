@@ -35,7 +35,7 @@ export function StarPhoto({ star, className, whole, mini, onLoad }: { star: Star
       {!mini && <svg viewBox="0 0 24 24" className="h-1/4 max-h-8 fill-white" aria-hidden="true">
         <path d="m12 2 2.9 6.6 7.1.7-5.4 4.7 1.6 7L12 17.3l-6.2 3.7 1.6-7L2 9.3l7.1-.7z" />
       </svg>}
-      <span className="font-display text-sm leading-tight font-bold break-words">{mini ? initials(star.name) : star.name}</span>
+      <span className={`leading-tight font-extrabold break-words ${whole ? "text-2xl" : "text-sm"}`}>{mini ? initials(star.name) : star.name}</span>
     </div>
   );
 }
