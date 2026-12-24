@@ -1,0 +1,241 @@
+# johnnycash|Johnny Cash|classic|1955|the US|s
+a Cash|J. R. Cash
+f I was born in Kingsland, Arkansas, in the US.
+d I made my first recordings in 1955.
+c I worked as a Morse code operator in the US Air Force in West Germany.
+? What would your first Morse message be?
+- Send snacks|Dot dot dash: snacks are on the way.
+- Just hello|A classic. Short, polite and full of beeps.
+- SOS, it's Monday|Message received. Monday can't be stopped.
+c I had a starring role in an episode of the TV show Columbo. The episode is called "Swan Song".
+c In 2003 I became the oldest artist ever nominated for an MTV Video Music Award.
+c On stage I wore all black, and it earned me a nickname.
+c My songs "I Walk the Line" and "Ring of Fire" both reached number one on the US country charts.
+# patsycline|Patsy Cline|classic|1955|the US|s
+a Patsy|Cline|Hensley
+f I was born in Winchester, Virginia, in the US.
+d My first single came out in 1955.
+c I once worked as a store clerk and soda jerk.
+? What would you order at the soda counter?
+- A cherry cola|Coming up, with one very shiny cherry.
+- A milkshake|Two straws, just in case.
+- Just water|The counter tries to hide its surprise.
+c At 15 I wrote a letter to the Grand Ole Opry to ask for an audition.
+c I was the first female country artist to headline her own show in Las Vegas.
+c In 1973 I became the first female performer in the Country Music Hall of Fame.
+c I sang "Walkin' After Midnight", "I Fall to Pieces" and "Crazy".
+# willienelson|Willie Nelson|classic|1956|the US|s
+a Willie|Nelson|Trigger
+f I was born in Abbott, Texas, in the US.
+d I made my first record in 1956.
+c I worked as a radio disc jockey in Texas, and also as a bouncer, a saddle maker and a tree trimmer.
+? Which of those jobs would you try?
+- Radio|Good morning, listeners. Traffic is terrible.
+- Saddle maker|The horses will leave honest reviews.
+- Tree trimmer|A job with branches everywhere.
+c I trained in taekwondo and earned a black belt.
+c I bought my guitar for $750 without seeing it first, and named it after a horse.
+c In 1985 I helped organize the first Farm Aid concert, to help American farmers.
+c My album Red Headed Stranger came out in 1975. My song "On the Road Again" is from the film Honeysuckle Rose.
+# simongarfunkel|Simon & Garfunkel|classic|1957|the US|g
+a Simon|Garfunkel|Paul Simon|Art Garfunkel|Simon and Garfunkel
+w A duo. There are two of us.
+f We met at school in Queens, New York City, in the US.
+d Our first single came out in 1957.
+c Our first single came out under the name Tom & Jerry.
+? Are you more of a cat or a mouse?
+- Cat|Nap first, plans later.
+- Mouse|Small, quick and always near the cheese.
+- The cheese|A brave answer. Watch your back.
+c Our album Wednesday Morning, 3 A.M. sold only 3,000 copies when it was released.
+c More than 500,000 people came to our concert in Central Park, New York, in September 1981.
+c Our music features prominently in the 1967 film The Graduate.
+c "The Sound of Silence" was a US number one for us, and "Mrs. Robinson" won Record of the Year.
+# lorettalynn|Loretta Lynn|classic|1960|the US|s
+a Loretta|Lynn|Webb|Coal Miner's Daughter
+f I was born in Butcher Hollow, Kentucky, in the US.
+d I signed my first record contract in 1960.
+c I owned a ranch in Hurricane Mills, Tennessee. It was billed as the seventh largest attraction in the state.
+? What would you keep on a ranch?
+- Horses|They have already picked the best field.
+- Goats|The fence is now a suggestion.
+- A hammock|The hardest-working item on the whole ranch.
+c In 1987 I said that eight of my songs had been banned.
+c In 1972 I was the first woman to win Entertainer of the Year at the CMA Awards.
+c A 1980 musical film was based on my life. It has the same title as my 1976 autobiography.
+c My songs include "I'm a Honky Tonk Girl" and "You Ain't Woman Enough (To Take My Man)".
+# bobdylan|Bob Dylan|classic|1962|the US|s
+a Dylan|Zimmerman
+f I was born in Duluth, Minnesota, in the US, and grew up in Hibbing.
+d My first album came out in 1962.
+c I hosted a weekly radio show. Each programme had a theme, like weather, weddings, dance or dreams.
+? What theme would your radio show have?
+- Rain|Tonight's forecast: drizzle with a good beat.
+- Food|The listeners are hungry by minute three.
+- Lost socks|A sad subject. Half the pairs are missing.
+c I also draw and paint. Since 1994 I have published several books of my art.
+c On 25 July 1965, at the Newport Folk Festival, I played my first electric set since high school.
+c I was awarded the 2016 Nobel Prize in Literature.
+c My songs include "Blowin' in the Wind", "The Times They Are a-Changin'" and the six-minute "Like a Rolling Stone".
+# dollyparton|Dolly Parton|classic|1967|the US|s
+a Parton|Dollywood
+f I was born in a one-room cabin in Tennessee, in the US.
+d My first album came out in 1967.
+c I wrote my first song at age six. I went on to write more than 3,000.
+? What did you make up when you were six?
+- A secret language|Only two people ever spoke it. Still counts.
+- A song about a dog|Every dog deserves an anthem.
+- Excuses|An early start in creative writing.
+c My book programme mails children one free book a month until they start kindergarten.
+? Which book would you read again tonight?
+- A mystery|The butler looks nervous already.
+- A children's book|Big pictures, short chapters. Perfect bedtime.
+- A cookbook|Dangerous reading on an empty stomach.
+c I performed at Glastonbury Festival for the first time in 2014.
+c In my first feature film, in 1980, I played a secretary.
+c I sing "Jolene" and "Coat of Many Colors", and "9 to 5" was a US number one for me.
+# leonardcohen|Leonard Cohen|classic|1967|Canada|s
+a Leonard|Cohen
+f I was born in Westmount, Quebec, in Canada.
+d My first album came out in 1967.
+c I formed a country and folk group called the Buckskin Boys.
+c I published a book of poems in 1956 and two novels in the 1960s, The Favourite Game and Beautiful Losers.
+? What would your novel be about?
+- A detective cat|It solves every case, then naps on the clues.
+- My daily commute|Four hundred pages. The bus is late in all of them.
+- A lost umbrella|Gripping. It turns up in chapter nine.
+c In September 1960 I bought a house on the Greek island of Hydra.
+c In 2011 I won the Prince of Asturias Award for literature.
+c I wrote "Suzanne" in 1966. I released "Hallelujah" in 1984 on my seventh album, Various Positions.
+# jonimitchell|Joni Mitchell|classic|1968|Canada|s
+a Joni|Mitchell|Roberta Joan Anderson
+f I was born in Macleod, Alberta, in Canada. I call Saskatoon my hometown.
+d My first album came out in 1968.
+c My first paid show was on 31 October 1962, at a club in Saskatoon.
+? What would you wear to work on Halloween?
+- A ghost sheet|Cheap, quick and very good for meetings.
+- A pirate hat|The office now has a captain.
+- Normal clothes|The scariest costume of all.
+c I have written songs in about 50 different guitar tunings.
+c I designed most of my own album covers.
+c In July 2022 I appeared unannounced on the last day of the Newport Folk Festival.
+c My 1971 album is called Blue. My songs include "Big Yellow Taxi" and "Both Sides, Now".
+# johndenver|John Denver|classic|1969|the US|s
+a Denver|Deutschendorf
+f I was born in Roswell, New Mexico, in the US.
+d I went solo and released an album in 1969.
+c I composed one of my songs in 10 minutes while sitting on a ski lift in Colorado.
+? What can you finish in 10 minutes?
+- A big breakfast|Impressive. The toast never stood a chance.
+- A nap|Short, but a classic.
+- Nothing at all|Ten minutes of nothing is still a plan.
+c Outside music I took photographs. More than 40 of them went on show at a gallery in 2014.
+c I gave 11 concerts in the USSR. They were the first there by any American artist in more than a decade.
+c I hosted the Grammy Awards five times in the 1970s and 1980s.
+c Two of my songs became state songs: "Rocky Mountain High" in Colorado and "Take Me Home, Country Roads" in West Virginia.
+# tracychapman|Tracy Chapman|modern|1988|the US|s
+a Tracy|Chapman
+f I was born in Cleveland, Ohio, in the US.
+d My first album came out in 1988.
+c I had a ukulele at age three, and I was writing songs at age eight.
+c As a student I studied anthropology and played music in Harvard Square and on subway platforms.
+? What do you do while you wait for a train?
+- Count the tiles|412. The train is still not here.
+- People-watch|Everyone else is doing the same.
+- Check my phone|The signal left on the last train.
+c A village in France, Saint-Jean-d'Heurs, named a street after me.
+c A song of mine from 1988 won Song of the Year at the Country Music Association Awards in 2023.
+c My songs include "Fast Car" and "Give Me One Reason", which reached number three in the US.
+# garthbrooks|Garth Brooks|modern|1989|the US|s
+a Garth|Brooks|Troyal|Chris Gaines
+f I was born in Tulsa, Oklahoma, in the US.
+d My first album came out in 1989.
+c I had a track scholarship at Oklahoma State University, where I threw the javelin.
+? Which sport would get you a scholarship?
+- Speed walking|Very fast. Very serious. Great elbows.
+- Sofa sitting|Gold medal form, year after year.
+- Table tennis|Small table, big future.
+c I signed with the San Diego Padres for baseball spring training in 1998 and 1999.
+c In 1999 I took on the persona of a rock musician who doesn't exist.
+c In 2016 I became the first artist to have seven diamond albums in the US.
+c My album Ropin' the Wind entered the US album chart at number one. My songs include "The Dance" and "If Tomorrow Never Comes".
+# thechicks|The Chicks|modern|1990|the US|g
+a Dixie Chicks|Chicks|Dixie|Natalie Maines|Maines|Maguire|Strayer|Emily|Martie|Natalie
+w A band. There are three of us.
+f We formed in Dallas, Texas, in the US.
+d We formed in 1989, and we produced our first album ourselves.
+c For six years we played on the street and toured bluegrass festivals and small venues.
+? How would you win over a busy street?
+- Juggle|Three oranges, one brave crowd.
+- Dance|The pigeons are clapping. Probably.
+- Hide behind a tree|A quiet show, but the tree was moved.
+c In June 2020 we dropped a word from our name.
+c At one Grammy Awards we won all five categories we were nominated for.
+c We were the first female band to have three albums debut at number one in the US.
+c Our album Wide Open Spaces went 13 times platinum. Our songs include "Goodbye Earl" and "Not Ready to Make Nice".
+# shaniatwain|Shania Twain|modern|1993|Canada|s
+a Shania|Twain|Eilleen
+f I grew up in Timmins, Ontario, in Canada.
+d My first album came out in 1993.
+c In the early 1980s I worked in reforestation in northern Ontario.
+? Which tree would you plant?
+- An apple tree|Snacks in only a few years.
+- A giant oak|The squirrels send their thanks.
+- A cactus|Not quite a tree, but full marks for spirit.
+c I earned money by performing at a holiday spot, the Deerhurst Resort.
+c I performed in the Super Bowl halftime show in January 2003.
+c Three of my albums in a row were certified diamond.
+c My 1997 album Come On Over has "You're Still the One", "That Don't Impress Me Much" and "Man! I Feel Like a Woman!".
+# carrieunderwood|Carrie Underwood|modern|2005|the US|s
+a Carrie|Underwood
+f I grew up on a farm in Checotah, Oklahoma, in the US.
+d My first album came out in November 2005.
+c I have waited tables at a pizzeria and worked at a zoo and a veterinary clinic.
+? Pizzeria or zoo: where would you work?
+- Pizzeria|The staff meals are round and excellent.
+- Zoo|The penguins have asked for you by name.
+- Both|Just don't mix up the lunch orders.
+c In 2013 I starred in the TV special The Sound of Music Live!
+c In 2013 I started performing the intro song for Sunday Night Football on NBC.
+c With "Inside Your Heaven" I was the first country artist ever to debut at number one on the Billboard Hot 100.
+c I won the fourth season of American Idol in 2005, and "Before He Cheats" went 11 times platinum.
+# mumfordsons|Mumford & Sons|modern|2008|England|g
+a Mumford|Marcus|Lovett|Dwane|Winston Marshall|Mumford and Sons
+w A band.
+f We formed in London, England.
+d Our first EP came out in November 2008.
+c We once toured in vintage rail cars, playing six outdoor places in about a week.
+? What do you do on a long train ride?
+- Look out of the window|Cows, field, cows. A fine show.
+- Eat everything|The snacks were gone before the first station.
+- Sleep|Next stop: three stops too far.
+c The banjo was a big part of our sound, but we left it off our album Wilder Mind.
+c We headlined Glastonbury Festival on 30 June 2013.
+c Our album Babel was the fastest selling album of 2012 in the UK and won the Grammy for Album of the Year.
+c Our songs include "Little Lion Man", "The Cave" and "I Will Wait".
+# kaceymusgraves|Kacey Musgraves|modern|2012|the US|s
+a Kacey|Musgraves
+f I was born in Sulphur Springs, Texas, in the US.
+d My solo debut single came out in 2012.
+c I wrote my first song for my elementary school graduation.
+c I have won national championships in yodeling.
+? Where would you practise yodeling?
+- In the shower|The tiles sing the second part.
+- On a mountain|The echo wants a solo too.
+- In a lift|Everyone gets off at the next floor.
+c One of my old jobs was performing as Hannah Montana at children's birthday parties.
+c In 2007 I came seventh on the TV contest Nashville Star.
+c Golden Hour won me the Grammy for Album of the Year in 2019. "Merry Go 'Round" won Best Country Song.
+# chrisstapleton|Chris Stapleton|modern|2013|the US|s
+a Stapleton|SteelDrivers
+f I was born in Lexington, Kentucky, in the US.
+d My first solo single came out in October 2013.
+c In 1996 I moved to Nashville to study biomedical engineering.
+? What would you invent?
+- A silent alarm clock|Peaceful, and everyone is late.
+- Self-folding laundry|The world has waited long enough.
+- Endless coffee|Productivity rises. Sleep leaves town.
+c I wrote more than one thousand songs in about ten years.
+c In 2019 I was an extra in an episode of Game of Thrones.
+c I sang the US national anthem at the Super Bowl in February 2023.
+c My first solo album was Traveller. My songs include "Broken Halos", and my "Tennessee Whiskey" went diamond.
