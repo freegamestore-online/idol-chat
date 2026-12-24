@@ -1,153 +1,132 @@
-import {
-  GameAuth,
-  GameResultScreen,
-  GameShell,
-  GameTopbar,
-  ScorePopup,
-  StartScreen,
-  useHaptics,
-  useShake,
-} from "@freegamestore/games";
-import { useRef, useState } from "react";
-import { GameGrid } from "./components/GameGrid";
-import { useHighScore } from "./hooks/useHighScore";
-import { litGrid, nextCell, pointsFor, ROUNDS } from "./lib/lights";
+import { GameConfirm, GameShell, GameTopbar } from "@freegamestore/games";
+import { useEffect, useState } from "react";
+import { choose, enter, giveUp, guess, markRead, newSave, SLOTS, sayNick, TOTAL_STARS } from "./game/engine";
+import { STYLES } from "./content/styles";
+import { loadSave, storeSave } from "./game/save";
+import type { Slot } from "./game/types";
+import { Avatar } from "./ui/Avatar";
+import { Conversation } from "./ui/Conversation";
+import { Doodles } from "./ui/Doodles";
+import { Inbox } from "./ui/Inbox";
+import { Scrapbook } from "./ui/Scrapbook";
+import { StylePicker } from "./ui/StylePicker";
+import { type Tab, TabBar } from "./ui/TabBar";
 
-type Phase = "start" | "play" | "done";
-type Cell = { row: number; col: number };
-
-const HOW_TO_PLAY = [
-  { heading: "Find the light", text: "One cell on the grid lights up. Tap it." },
-  { heading: "Be quick", text: "The faster the tap, the more points you score." },
-  { heading: `${ROUNDS} lights`, text: "Clear them all to finish the round." },
-] as const;
-
-/**
- * Example game: tap the lit cell. It shows the start screen, the feel kit
- * (score pop-ups, shake, haptics) and the result screen. Replace it with your game.
- */
 export default function App() {
-  const [phase, setPhase] = useState<Phase>("start");
-  const [score, setScore] = useState(0);
-  const [round, setRound] = useState(0);
-  const [lit, setLit] = useState<Cell>(() => nextCell(null));
-  const [pops, setPops] = useState<{ id: number; points: number; x: number; y: number }[]>([]);
-  const { highScore: best, updateHighScore: updateBest } = useHighScore("Idol Chat-best");
-  const [isNewBest, setIsNewBest] = useState(false);
-  const shownAt = useRef(0);
-  const popId = useRef(0);
-  const areaRef = useRef<HTMLDivElement>(null);
-  const shake = useShake(areaRef);
-  const haptics = useHaptics();
+  const [save, setSave] = useState(loadSave);
+  const [open, setOpen] = useState<Slot | null>(null);
+  const [tab, setTab] = useState<Tab>(() => (save.room ? "chats" : "styles"));
+  /** The star whose scrapbook page is open. */
+  const [page, setPage] = useState<string | null>(null);
+  const [asking, setAsking] = useState(false);
+  useEffect(() => storeSave(save), [save]);
+  const unread = !save.room ? 0 : SLOTS.filter((slot) => save.chats[slot].log.length > save.chats[slot].read).length;
 
-  function start() {
-    setScore(0);
-    setRound(0);
-    setLit(nextCell(null));
-    shownAt.current = performance.now();
-    setPhase("play");
-  }
-
-  function tapCell(row: number, col: number, event?: { clientX: number; clientY: number }) {
-    if (phase !== "play") return;
-    if (row !== lit.row || col !== lit.col) {
-      shake();
-      haptics.pulse(40);
-      return;
-    }
-    const points = pointsFor(performance.now() - shownAt.current);
-    const area = areaRef.current?.getBoundingClientRect();
-    popId.current += 1;
-    setPops((p) => [
-      ...p,
-      {
-        id: popId.current,
-        points,
-        x: (event?.clientX ?? 0) - (area?.left ?? 0),
-        y: (event?.clientY ?? 0) - (area?.top ?? 0),
-      },
-    ]);
-    haptics.pulse(15);
-    const total = score + points;
-    setScore(total);
-    if (round + 1 >= ROUNDS) {
-      setIsNewBest(total > best);
-      updateBest(total);
-      haptics.pulse([30, 40, 30]);
-      setPhase("done");
-      return;
-    }
-    setRound(round + 1);
-    setLit(nextCell(lit));
-    shownAt.current = performance.now();
-  }
-
-  if (phase === "start") {
-    return (
-      <GameShell topbar={<GameTopbar title="Idol Chat" score={0} />}>
-        <GameAuth />
-        <StartScreen
-          title="Idol Chat"
-          tagline="Tap the light, fast."
-          howToPlay={HOW_TO_PLAY}
-          onPlay={start}
-        />
-      </GameShell>
-    );
-  }
-
-  const grid = litGrid(lit);
   return (
     <GameShell
       topbar={
         <GameTopbar
           title="Idol Chat"
-          showScore
-          score={score}
-          stats={[{ label: "Best", value: best }]}
+          stats={[{ label: "Found", value: `${Object.keys(save.found).length}/${TOTAL_STARS}`, accent: true }]}
+          onRestart={() => setAsking(true)}
+          rules={
+            <div className="space-y-3">
+              <p>Pick a style and its years. Four mystery idols from it are in your inbox. Each one is a real star or composer, but the chat never says who.</p>
+              <p>Ask questions, collect clues and answer back. Then tap Guess who it is. You can guess as often as you like.</p>
+              <p>Each chat starts with five stars. A wrong guess costs one, but it also gets you a hint. The first four clues and answers are free, and after that every two cost a star.</p>
+              <p>Every star you guess right goes into your scrapbook. There are {TOTAL_STARS} to find, in {STYLES.length} styles. Change the style at any time: your chats wait for you.</p>
+            </div>
+          }
+          about={
+            <div className="space-y-3">
+              <p>
+                An unofficial fan game, free on{" "}
+                <a className="text-accent underline" href="https://freegamestore.online">
+                  FreeGameStore
+                </a>
+                . It is not connected to any artist, estate or label.
+              </p>
+              <p>
+                This is a guessing game. The clues are true facts, written in advance as if the star was texting. They are not quotes, and no star writes or speaks here. The facts were checked on Wikipedia in December 2026. The eras are a rough guide.
+              </p>
+              <p>Photos come from Wikimedia Commons. The credits are at the end of the scrapbook. Your chats stay on this device.</p>
+            </div>
+          }
         />
       }
     >
-      <GameAuth />
-      <div ref={areaRef} className="relative flex h-full w-full items-center justify-center">
-        <GameGrid
-          grid={grid}
-          onCellClick={(r, c) => tapCell(r, c)}
-          renderCell={(on, r, c) => (
-            <button
-              type="button"
-              aria-label={`Row ${r + 1}, column ${c + 1}${on ? ", lit" : ""}`}
-              onClick={(e) => {
-                e.stopPropagation();
-                tapCell(r, c, e);
+      <div className="absolute inset-0 flex">
+        <div className={`min-h-0 w-full flex-col bg-paper wide:flex wide:w-80 wide:shrink-0 lg:wide:w-96 wide:border-r wide:border-line ${open ? "hidden" : "flex"}`}>
+          {tab === "styles" || (tab === "chats" && !save.room) ? (
+            <StylePicker
+              room={save.room}
+              found={save.found}
+              onPick={(room) => {
+                if (room !== save.room) setOpen(null);
+                setSave((s) => enter(s, room));
+                setTab("chats");
               }}
-              className={`size-full rounded-lg border border-line outline-none transition-colors focus-visible:ring-4 focus-visible:ring-accent-ink motion-reduce:transition-none ${on ? "bg-accent shadow-lg" : "bg-panel"}`}
             />
+          ) : tab === "chats" ? (
+            <Inbox
+              save={save}
+              room={save.room!}
+              onStyles={() => setTab("styles")}
+              open={open}
+              onOpen={setOpen}
+              onStar={(id) => {
+                setPage(id);
+                setTab("scrapbook");
+              }}
+            />
+          ) : (
+            <Scrapbook found={save.found} page={page} onPage={setPage} />
           )}
-        />
-        {pops.map((p) => (
-          <ScorePopup
-            key={p.id}
-            points={p.points}
-            x={p.x}
-            y={p.y}
-            onDone={() => setPops((all) => all.filter((q) => q.id !== p.id))}
+          <TabBar
+            tab={tab === "chats" && !save.room ? "styles" : tab}
+            unread={unread}
+            onTab={(next) => {
+              setPage(null);
+              setTab(next);
+            }}
           />
-        ))}
+        </div>
+        {open ? (
+          <Conversation
+            key={`${open}${save.chats[open].n}`}
+            chat={save.chats[open]}
+            room={save.room!}
+            onRead={(read) => setSave((s) => markRead(s, open, read))}
+            onChoose={(i) => setSave((s) => choose(s, open, i))}
+            onNick={(nick) => setSave((s) => sayNick(s, open, nick))}
+            onGuess={(star) => setSave((s) => guess(s, open, star))}
+            onGiveUp={() => setSave((s) => giveUp(s, open))}
+            onBack={() => setOpen(null)}
+          />
+        ) : (
+          <div className="relative hidden flex-1 flex-col items-center justify-center gap-4 bg-chat p-8 text-center wide:flex">
+            <Doodles />
+            <Avatar n={0} className="relative size-24" />
+            <p className="relative rounded-full bg-theirs px-4 py-2 font-semibold shadow-xs">{save.room ? "Pick a chat. Who could it be?" : "Pick a style to get your first messages."}</p>
+          </div>
+        )}
       </div>
-      {phase === "done" && (
-        <GameResultScreen
-          tone="win"
-          title="Round complete"
-          message={`You cleared all ${ROUNDS} lights.`}
-          stats={[
-            { label: "Score", value: String(score) },
-            { label: "Best", value: String(best) },
-          ]}
-          badge={isNewBest ? "New best!" : undefined}
-          action={{ label: "Play again", onClick: start }}
-        />
-      )}
+      <GameConfirm
+        open={asking}
+        title="Start over?"
+        message="This deletes your chats and scrapbook on this device."
+        confirmLabel="Start over"
+        cancelLabel="Keep them"
+        variant="danger"
+        onConfirm={() => {
+          setSave(newSave());
+          setOpen(null);
+          setTab("styles");
+          setPage(null);
+          setAsking(false);
+        }}
+        onCancel={() => setAsking(false)}
+      />
     </GameShell>
   );
 }
