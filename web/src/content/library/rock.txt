@@ -1,0 +1,718 @@
+# elvis|Elvis Presley|50s70s|1954|the US|s
+a Elvis|Presley|The King|King of Rock and Roll|Graceland
+p Elvis Presley promoting Jailhouse Rock.jpg|Metro-Goldwyn-Mayer, Inc.|Public domain
+f I was born in Tupelo, Mississippi, and moved to Memphis, Tennessee, when I was 13.
+d I began my music career in 1954.
+c I got my first guitar as a birthday present.
+? What's the best birthday present you ever got?
+- A bike|Two wheels, zero wrapping paper left. Classic.
+- Something homemade|Glue, glitter and effort. Hard to beat.
+- Cake. Only cake.|A gift that never needs batteries.
+c In March 1957 I bought a mansion with 18 rooms.
+c In 1973 I gave the first concert by a solo artist to be broadcast around the world. It came from Hawaii.
+? Beach or mountains for your next holiday?
+- Beach, obviously|Sand in every bag until next summer, then.
+- Mountains|Great views, sore legs. Fair trade.
+- My sofa|No packing, no passport, perfect weather.
+c My song "Heartbreak Hotel" came out in January 1956 and hit number one in the US. My first film was Love Me Tender.
+# beachboys|The Beach Boys|50s70s|1961|the US|g
+a Beach Boys|Brian Wilson|Carl Wilson|Dennis Wilson|Mike Love|Al Jardine|Bruce Johnston
+w A band, not one person.
+f We formed in Hawthorne, California, in 1961.
+d Our debut album came out in October 1962.
+c Our first name as a band was the Pendletones.
+? If you could pick a new name today, would you?
+- Yes, something dramatic|Please practise the signature first.
+- No, mine is fine|The name tags stay valid. Good.
+- Only for one weekend|A name on holiday. Interesting concept.
+c In 1988 we had our first US number one single in 22 years.
+c We released our album Pet Sounds on 16 May 1966.
+c Our first album was called Surfin' Safari. Our song "Good Vibrations" was our third US number one.
+? Have you ever tried surfing?
+- Yes, and I stood up!|For how long? Even two seconds counts.
+- I mostly fell off|That is swimming with extra steps.
+- Only on the sofa|Low waves, excellent cushions.
+# beatles|The Beatles|50s70s|1962|England|g
+a Beatles|Fab Four|Lennon|McCartney|Harrison|Ringo|Starr
+w A band. There were four of us.
+f We formed in Liverpool, in England.
+d Our first single, "Love Me Do", came out in October 1962.
+c With our album Help! we became the first rock group to be nominated for the Grammy for Album of the Year.
+c On 30 January 1969 we were filmed playing on a rooftop in London.
+? What would you do with a big empty rooftop?
+- Plant a garden|Tomatoes with a skyline view. Very fancy.
+- Throw a party|The pigeons are on the guest list already.
+- Stay away, it's high|The ground floor sends its regards.
+c We once played to a world-record crowd of 55,600 people at Shea Stadium in New York.
+c We once held twelve places on the Billboard Hot 100 at the same time, including the whole top five.
+c We sang "All You Need Is Love" on the first live global television link, to about 350 million viewers.
+# rollingstones|The Rolling Stones|50s70s|1963|England|g
+a Stones|Jagger|Keith Richards|Charlie Watts|Ronnie Wood|Brian Jones|Bill Wyman
+w A band, not one person.
+f We are an English band. We played our first show in London in July 1962.
+d Our first single came out on 7 June 1963.
+c Our album Hackney Diamonds became our fourteenth UK number one album.
+c We played a free concert on Copacabana beach in Rio de Janeiro. Over one million people came.
+? What do you always bring to the beach?
+- A good book|Half read, fully sandy by sunset.
+- Way too many snacks|The seagulls have been informed.
+- Only sunscreen|Smart. Shiny, but smart.
+c Our logo is a mouth with its tongue out.
+? If you had your own logo, what would it be?
+- A sleepy cat|Would look great on a pillow.
+- A slice of pizza|Strong brand. Slightly greasy.
+- Just my initials|Clean, simple, easy to embroider.
+c Our first international number one hit was "(I Can't Get No) Satisfaction".
+# bowie|David Bowie|50s70s|1964|England|s
+a Bowie|Ziggy|Ziggy Stardust|Thin White Duke|Davie Jones|David Jones
+f I was born in Brixton, in London.
+d My debut single, "Liza Jane", came out in June 1964.
+c I recorded the narration for a version of Peter and the Wolf.
+? Which animal would you like to be for a day?
+- A cat|Sixteen hours of sleep. Solid plan.
+- An eagle|No traffic up there at all.
+- A dolphin|Permanent smile, permanent bath.
+c I was one of the first artists to connect with fans directly through the internet, on my own website.
+c I starred in the 1986 film Labyrinth and wrote five songs for it.
+? How would you get out of a maze?
+- Always turn left|Slow, steady and a little dizzy.
+- Leave a trail of crumbs|The birds thank you for lunch.
+- Climb over the hedge|Not elegant, but very quick.
+c My song "Space Oddity" came out five days before the Apollo 11 launch in July 1969. I also had a number one with "Let's Dance".
+# hendrix|Jimi Hendrix|50s70s|1966|the US|s
+a Jimi|Hendrix|Experience|Jimi Hendrix Experience
+f I was born in Seattle, in the US, and I moved to England in late 1966.
+d The first single with my band came out on 16 December 1966.
+c I once completed paratrooper training.
+c I got my first acoustic guitar when I was 15. It cost 5 dollars.
+? What's the best thing you ever bought for very little money?
+- A lucky old jacket|Pockets full of someone's old bus tickets.
+- A second-hand book|Free coffee stain on page 40 included.
+- Street food|Gone in two minutes, remembered for years.
+c I set my guitar on fire on stage at the Monterey Pop Festival in 1967.
+c "Purple Haze" was a UK number three hit for me in 1967. My album Electric Ladyland reached number one in the US.
+# doors|The Doors|50s70s|1967|the US|g
+a Doors|Morrison|Manzarek|Krieger|Densmore
+w A band. There were four of us.
+f We formed in Los Angeles in 1965.
+d Our debut album came out in the first week of January 1967.
+c We took our name from the title of a book.
+? Where do you like to read?
+- In bed|One more page, said everyone at 2 a.m.
+- On the train|Good book, missed stop. A classic pair.
+- I wait for the film|Popcorn is easier to turn than pages.
+c From May 1966 we were the house band at a club called the Whisky a Go Go.
+c We were the first American band to have eight gold and platinum albums in a row.
+c Our song "Light My Fire" was number one in the US. We also recorded "Riders on the Storm".
+# pinkfloyd|Pink Floyd|50s70s|1967|England|g
+a Floyd|Syd Barrett|Roger Waters|David Gilmour|Gilmour|Nick Mason|Richard Wright
+w A band, not one person.
+f We formed in London in 1965.
+d Our debut album came out in 1967.
+c Early on we changed our name several times. One of the names was the Screaming Abdabs.
+c Our early light shows used coloured slides and ordinary lamps from home.
+? What light do you like in the evening?
+- Candles|Cosy. Keep them away from the curtains.
+- Fairy lights|December, all year round. Approved.
+- Only my phone screen|The modern campfire.
+c One of our album covers shows a pig in the air above Battersea Power Station.
+c Our album The Dark Side of the Moon stayed on the US album chart for more than fourteen years.
+c Our song "Another Brick in the Wall (Part 2)" was number one in the US and the UK.
+? Which school lesson did you like most?
+- Art|Paint on the sleeves, proof of genius.
+- Maths|Two plus two still says hello.
+- Lunch break|A strong subject. Top marks for everyone.
+# fleetwoodmac|Fleetwood Mac|50s70s|1968|England|g
+a Fleetwood|Stevie Nicks|Nicks|Lindsey Buckingham|Buckingham|McVie|Peter Green
+w A band, not one person.
+f We formed in London in July 1967.
+d Our debut album came out in February 1968.
+c We played our first show at a jazz and blues festival on 13 August 1967.
+? What does your perfect Sunday look like?
+- Sleep until noon|The alarm clock gets a day off too.
+- A long walk|Bonus points for every dog you meet.
+- Cooking all day|The kitchen will need its own Monday.
+c In 1968 we had a UK number one with "Albatross". Nobody sings on it.
+c We got a star on the Hollywood Walk of Fame on 10 October 1979.
+c Our album Rumours won the Grammy for Album of the Year. By 2003 it had sold over 19 million copies in the US.
+c Our song "Dreams" was a US number one. "Go Your Own Way" is ours too.
+? Do you remember your dreams?
+- Every single one|That must be a very full notebook.
+- Never|A quiet night shift up there.
+- Only the weird ones|The best shelf in the library.
+# ledzeppelin|Led Zeppelin|50s70s|1969|England|g
+a Zeppelin|Zep|Robert Plant|Jimmy Page|Bonham|John Paul Jones
+w A band. There were four of us.
+f We formed in London in 1968.
+d Our debut album came out in 1969.
+c We once played to 56,800 fans at Tampa Stadium in Florida and broke a concert record.
+c We used to travel in a private Boeing 720 jet. Its nickname was the Starship.
+? Window seat or aisle seat?
+- Window, always|Forehead on the glass, clouds on the menu.
+- Aisle|Freedom for the knees. Wise.
+- The middle one|A brave answer. Both armrests are yours.
+c 20 million ticket requests were sent online for one concert of ours. That was a record.
+c One of our albums has no official title. We never released our song "Stairway to Heaven" as a single.
+# eagles|Eagles|50s70s|1972|the US|g|Eagles_(band)
+a The Eagles|Don Henley|Henley|Glenn Frey|Frey|Joe Walsh|Don Felder|Timothy B. Schmit
+w A band, not one person.
+f We formed in Los Angeles in 1971.
+d We recorded our debut album in England in February 1972.
+c One of our albums is all about outlaws of the Old West.
+? You ride into an old western town. What do you do first?
+- Find some food|Beans again. It is always beans.
+- Look after the horse|The horse gives you five stars.
+- Buy a big hat|Now the doorways are the problem.
+c In September 2024 we began a run of concerts at Sphere in the Las Vegas Valley.
+c One of our greatest hits albums became the highest-selling album of the 20th century in the US.
+c Our first single was "Take It Easy". Our song "Hotel California" won the Grammy for Record of the Year.
+? What matters most in a hotel?
+- The breakfast|Third plate, zero shame.
+- A comfy bed|Seven pillows, one sleeper.
+- The view|Curtains open, phone out. Naturally.
+# queen|Queen|50s70s|1973|England|g|Queen_(band)
+a Freddie Mercury|Freddie|Mercury|Brian May|Roger Taylor|John Deacon
+w A band. There were four of us.
+f We formed in London in 1970.
+d Our debut album came out in 1973.
+c We played our first gig at a fundraising event in Truro, in England, in June 1970.
+c In 1980 we released our soundtrack for the film Flash Gordon.
+? What superpower would you pick?
+- Flying|Watch out for low bridges and geese.
+- Being invisible|Free hide and seek wins for life.
+- Never needing sleep|So many extra breakfasts.
+c In 1981 we became the first rock band from outside the Americas to play stadiums in Latin America.
+c In January 1985 we headlined two nights of the first Rock in Rio, for over 300,000 people each night.
+c "Bohemian Rhapsody" was number one in the UK for nine weeks. Our "We Will Rock You" became an anthem at sports events.
+# acdc|AC/DC|50s70s|1974|Australia|g
+a ACDC|AC DC|Angus Young|Angus|Malcolm Young|Bon Scott|Brian Johnson
+w A band, not one person.
+f We formed in Sydney, in Australia, in November 1973.
+d Our first single came out on 22 July 1974.
+c We played our first official gig in a Sydney nightclub on 31 December 1973.
+? How do you like to spend New Year's Eve?
+- Fireworks!|Loud, bright and over by breakfast.
+- Quiet night at home|Pyjamas count as evening wear.
+- Asleep by ten|The new year will wait politely.
+c In 2004 a street in the centre of Melbourne was renamed after us.
+c We found our name on a sewing machine. It was a symbol on the power adapter.
+? Can you sew?
+- Yes, my own clothes|The shops are getting nervous.
+- Just a button|That already saves half the shirts.
+- I use tape|Bold fashion. Avoid the rain.
+c Highway to Hell was our first album in the US top 20. In 1990 we released "Thunderstruck".
+# thepolice|The Police|80s|1977|England|g
+a Police|Sting|Copeland|Summers
+w A band. There were three of us.
+f We formed in London, England, in 1977.
+d Our first single came out on 1 May 1977.
+c Our first world tour began in March 1980. It included Mexico, India, Taiwan, Hong Kong, Greece and Egypt.
+? What do you always pack for a trip?
+- Too many shoes|Two feet, nine options.
+- Snacks|Half gone before the station.
+- Just a toothbrush|Light bag, fresh breath, no plan.
+c Our bleached blond hair became a trademark by accident. In February 1978 we were asked to do a chewing gum commercial.
+? Would you dye your hair a wild colour?
+- Already did|The bathroom towels remember.
+- Maybe blue|Matches the sky and most jeans.
+- Not a chance|The hairdresser puts the bleach away.
+c We recorded our album Ghost in the Machine on the Caribbean island of Montserrat.
+c "Message in a Bottle" and "Walking on the Moon" were our first UK number one singles.
+c We released "Roxanne" in 1978. Later, "Every Breath You Take" won the Grammy for Song of the Year.
+# thecure|The Cure|80s|1978|England|g
+a Cure|Easy Cure|Robert Smith|Tolhurst|Gallup
+w A band.
+f We formed in Crawley, England, in 1976.
+d Our first single came out in December 1978.
+c We first performed in public in April 1973, at an end of year show, as a one-off school band called Obelisk.
+? Were you ever in a school show?
+- Yes, as a tree|A very convincing trunk, no doubt.
+- I did the lights|Without you, just a dark room.
+- I hid backstage|The curtain kept the secret.
+c We won a talent competition, then signed a contract with a German record label on 18 May 1977.
+c We recorded Trilogy on two consecutive nights in November 2002, at the Tempodrom in Berlin.
+c We won the Brit Award for Best British Video for "Lullaby" in 1990, and Best British Group in 1991.
+c "Boys Don't Cry" was our second single. Years later, "Friday I'm in Love" was an international hit for us.
+? What is your favourite day of the week?
+- Friday, obviously|The weekend is already waving.
+- Sunday|Slow breakfast, slower lunch.
+- Monday, really|Monday is blushing right now.
+# ironmaiden|Iron Maiden|80s|1979|England|g
+a Maiden|Eddie|Bruce Dickinson|Dickinson|Steve Harris|Harris|Dave Murray|Nicko McBrain|Janick Gers
+w A band.
+f We formed in Leyton, East London, in England, in 1975.
+d Our first EP came out in 1979.
+c We played our first show at St. Nicks Hall in Poplar on 1 May 1976.
+c We were the first Western artists to bring full-scale production to the old Eastern Bloc.
+c One of our compilation albums also contained a computer game starring our mascot.
+? What would your own mascot be?
+- A sleepy cat|Naps before, during and after.
+- A dragon|Useful for toast, bad for curtains.
+- A potato|Down to earth. Literally.
+c Our aircraft got the name Ed Force One after a competition on our website.
+? Window seat or aisle?
+- Window|Clouds, clouds, one tiny farm.
+- Aisle|Freedom for knees everywhere.
+- Middle, I'm brave|Two armrests, no treaty.
+c The Number of the Beast was our first number 1 album in the UK. Our songs include "Run to the Hills" and "The Trooper".
+# u2|U2|80s|1980|Ireland|g
+a Bono|The Edge|Adam Clayton|Larry Mullen|Clayton|Mullen
+w A band. There are four of us.
+f We formed in Dublin, Ireland, in 1976.
+d Our first album came out in 1980.
+c On 18 March, early in our career, we won a talent contest called Pop Group '78.
+c Our first name was Feedback, one of the few technical terms we knew. Later we chose our final name from six options because we disliked it the least.
+? How do you pick a name for things?
+- First idea wins|Fast, bold, and hard to undo.
+- I make a long list|The list probably has a name too.
+- I ask everyone|Ten people, eleven answers.
+c When one of our tours ended in July 2011, it had set the record for the most tickets sold for a tour: 7.3 million.
+c We once released a new album digitally to all iTunes Store customers at no cost.
+? What free thing do you never say no to?
+- Free food|A full plate and an empty bill.
+- Stickers|The laptop lid fears for its space.
+- I always say no|A will of steel and a tidy bag.
+c Our number one hits in the US include "With or Without You" and "I Still Haven't Found What I'm Looking For".
+# duranduran|Duran Duran|80s|1981|England|g
+a Duran|Le Bon|Simon Le Bon|Nick Rhodes|Rhodes|John Taylor|Roger Taylor|Andy Taylor
+w A band.
+f We formed in Birmingham, England, in 1978.
+d Our first album came out in 1981.
+c Early on, we worked at a club, and we regularly rehearsed and performed there.
+? What was your first ever job?
+- Washing dishes|The bubbles did half the work.
+- Delivering papers|Up before the birds, paid in coins.
+- Still looking|The perfect job is running late.
+c In February 1984 we won two Grammys in the brand new Long Form and Short Form music video categories.
+c Our "Electric Barbarella" is one of the first singles ever to be sold online.
+c We made the first Bond theme to go to number one on the US charts: "A View to a Kill".
+? What gadget would you want as a spy?
+- A flying car|Parking just got interesting.
+- An invisible coat|Good luck finding it again.
+- A pen that is just a pen|Nobody will ever suspect it.
+c "Girls on Film" was a Top 5 hit for us, and "The Reflex" was a number one single in the US and the UK.
+# metallica|Metallica|80s|1982|the US|g
+a Hetfield|Ulrich|Lars|Hammett|Trujillo|Newsted
+w A band.
+f We formed in Los Angeles, in the US, in October 1981.
+d We recorded our first demo in early 1982.
+c A French printing press once printed green covers for one of our albums by mistake. They are now collector's items.
+? Do you collect anything?
+- Old coins|Heavy pockets, happy pockets.
+- Mugs|One shelf away from a cafe.
+- Only unread emails|An impressive and growing collection.
+c On March 7, 1999, we were inducted into the San Francisco Walk of Fame.
+c We became the first band to have five consecutive studio albums debut at number one on the Billboard 200.
+c On December 8, 2013, we played a show in Antarctica. We became the first band to play on all seven continents.
+? Could you live somewhere freezing cold?
+- Yes, with a big coat|Coat first, questions later.
+- Never|The radiator nods in agreement.
+- Only if there are penguins|Strict terms, but fair ones.
+c Our debut music video was for "One". "Enter Sandman" made Rolling Stone's list of the 500 Greatest Songs of All Time.
+# bonjovi|Bon Jovi|80s|1984|the US|g
+a Jon|Jovi|Sambora|Richie Sambora|Tico Torres|David Bryan
+w A band.
+f We formed in Sayreville, New Jersey, in the US, in 1983.
+d Our first album came out on January 21, 1984.
+c Our album New Jersey was legally released in the USSR.
+c We played the first ever show at the New Meadowlands Stadium in East Rutherford, New Jersey.
+c We played the last concerts at the old Wembley Stadium before it was demolished.
+? Are you usually first or last to leave a party?
+- Last, always|The host is already in pyjamas.
+- First, quietly|Gone before the cake was cut.
+- I'm the host|No escape, only washing up.
+c We became the first rock band to have a number one single on Billboard's Country Chart.
+c "You Give Love a Bad Name" and "Livin' on a Prayer" both hit number one on the Billboard Hot 100. "It's My Life" is ours too.
+? Where do you sing the loudest?
+- In the shower|Great echo, very small crowd.
+- In the car|The traffic light got a free show.
+- Karaoke night|The microphone needs a rest day.
+# gunsnroses|Guns N' Roses|80s|1986|the US|g
+a Axl|Axl Rose|Rose|Roses|Guns|Slash|Duff|McKagan|Izzy|Stradlin|GNR
+w A band.
+f We formed in Los Angeles, California, in the US, in March 1985.
+d Our first EP came out on December 12, 1986.
+c We released two albums on September 17, 1991. They debuted at number 1 and number 2 on the Billboard 200.
+c Our name was made in late 1984 by combining two band names.
+? Which two foods would you combine?
+- Chips and ice cream|Salty, sweet, slightly illegal.
+- Pizza and pasta|Italy would like a word.
+- None, keep them apart|The peas stay on their side.
+c One of our music videos became the most requested video on MTV.
+c Our debut album came out on July 21, 1987. It became the best selling debut album in US history.
+c "Sweet Child o' Mine" went to number one on the Billboard Hot 100. Another song of ours is "Welcome to the Jungle".
+? City or jungle for a weekend?
+- City, with coffee|The pigeons count as wildlife.
+- Jungle, all the way|Pack socks. Then more socks.
+- My sofa|A rare and peaceful habitat.
+# bjork|Björk|90s|1977|Iceland|s
+a Bjork|Guðmundsdóttir|Gudmundsdottir|Sugarcubes
+f I was born in Reykjavík, Iceland.
+d My first album came out in Iceland in December 1977. I was 11 when I recorded it.
+c On one of my albums, the tiny beats are made from household sounds.
+? What is the best sound in your home?
+- The kettle|A one note song with a warm ending.
+- Rain on the window|Free concert, front row sofa.
+- Silence|Rare. Collectors pay a lot for it.
+c In 2011 I released the first album to come out as a series of interactive apps.
+c I sang "Oceania" at the opening ceremony of the 2004 Summer Olympics in Athens.
+c I wore a famous swan dress at the 2001 Oscars.
+c My singles include "Army of Me", "Hyperballad" and "It's Oh So Quiet".
+# rhcp|Red Hot Chili Peppers|90s|1984|the US|g
+a RHCP|Chili Peppers|Peppers|Kiedis|Anthony|Flea|Frusciante|Chad Smith
+w A band. There are four of us.
+f We formed in Los Angeles, in the US.
+d Our first album came out in August 1984.
+c We played our first show in 1982 on Hollywood Boulevard, for a crowd of about 30.
+c We started out as Tony Flow and the Miraculously Majestic Masters of Mayhem.
+? Are you good at picking names?
+- Yes, I name everything|Even the toaster has a title now.
+- No, I take ages|Untitled is also a fine name.
+- I pick the longest one|The name badge will need two lines.
+c In 2019 we played a concert at the Pyramids of Giza in Egypt.
+c Our songs include "Under the Bridge", "Scar Tissue", "Otherside" and "Californication".
+# nirvana|Nirvana|90s|1989|the US|g|Nirvana_(band)
+a Cobain|Kurt|Grohl|Novoselic|Krist
+w A band. There were three of us.
+f We formed in Aberdeen, Washington, in the US.
+d Our first album came out in 1989.
+c Before we settled on our name, we had others, like Skid Row, Pen Cap Chew, Bliss and Ted Ed Fred.
+c The sleeve of our first album lists the price of the recording sessions: $606.17.
+? What do you never pay full price for?
+- Clothes|The sale rack salutes you.
+- Food|Yellow stickers taste just as good.
+- I always pay full price|Shop owners everywhere wave hello.
+c For our MTV Unplugged show, we chose not to play our best known songs.
+c In January 1992 one of our albums reached number one on the Billboard album chart.
+c Our songs include "Smells Like Teen Spirit", "In Bloom" and "Heart-Shaped Box".
+# greenday|Green Day|90s|1989|the US|g
+a Billie Joe|Armstrong|Dirnt|Tré Cool|Sweet Children
+w A band. There are three of us.
+f We formed in Rodeo, California, in the US.
+d Our first EP came out in April 1989.
+c Our first live show was in October 1987 at Rod's Hickory Pit in Vallejo, California.
+c We played a rock version of the show's theme song in The Simpsons Movie.
+c At Woodstock '94 we started an infamous mud fight.
+? Mud: fun or horrible?
+- Fun|The washing machine has asked for a word.
+- Horrible|Clean shoes club, member number one.
+- Fun for five minutes|A fair limit. Towels at the ready.
+c In 2010 a stage version of one of our albums opened on Broadway.
+c Our songs include "Longview", "Basket Case" and "Boulevard of Broken Dreams".
+# smashingpumpkins|The Smashing Pumpkins|90s|1990|the US|g
+a Smashing Pumpkins|Pumpkins|Corgan|Billy|Iha|Chamberlin|D'arcy
+w A band.
+f We formed in Chicago, in the US.
+d Our first single came out in 1990.
+c Our first show was in a Polish bar in July 1988. Our drummer was a machine.
+c In December 2000 we played a farewell concert that lasted four and a half hours, with 35 songs.
+? What could you do for four hours straight?
+- Sleep|A world class nap.
+- Play games|Just one more level, four hours later.
+- Talk|Water break at the two hour mark.
+c In 1996 we made a guest appearance in the Simpsons episode Homerpalooza.
+c Our 1995 double album went to number one in the US and became the best selling double album of the decade.
+c Our songs include "1979", "Tonight, Tonight" and "Bullet with Butterfly Wings".
+# pearljam|Pearl Jam|90s|1991|the US|g
+a Vedder|Eddie|Gossard|Ament|McCready|Mookie Blaylock
+w A band.
+f We are from Seattle, in the US.
+d Our first album came out in 1991.
+c We played our first official show at the Off Ramp Café in October 1990.
+c In 1994 we released an album on vinyl first. The CD and cassette followed two weeks later.
+? How do you listen to music most?
+- On my phone|A whole record shop in one pocket.
+- On vinyl|Extra points for the crackle.
+- On the car radio|Traffic jams need a soundtrack.
+c In 2000 and 2001 we released 72 live albums.
+c Our second album sold 950,378 copies in its first week in 1993. That was a record until 1998.
+c Our first album gave us the hits "Alive", "Even Flow" and "Jeremy".
+# blur|Blur|90s|1991|England|g|Blur_(band)
+a Damon Albarn|Albarn|Coxon|Alex James|Rowntree
+w A band. There are four of us.
+f We formed in London, England.
+d Our first album came out in 1991.
+c We used to be called Seymour. Then we chose our new name from a list.
+c In 2002 we recorded a song for the Beagle 2 lander to play once it touched down on Mars.
+? What would you take to Mars?
+- Snacks|The nearest shop is quite far away.
+- A good book|Long trip. Better make it two books.
+- A window seat|The view is mostly red, but very good.
+c We came up with one album over five days in Hong Kong, after a Japan tour was cancelled.
+c We won four awards at the 1995 Brit Awards, including Best Band.
+c Our singles include "Girls & Boys", "Country House" and "Song 2".
+# alanis|Alanis Morissette|90s|1991|Canada|s
+a Alanis|Morissette
+f I was born in Ottawa, Canada.
+d My first album came out in 1991, in Canada only.
+c In 1986 I acted in five episodes of the children's comedy show You Can't Do That on Television.
+? What did you watch after school?
+- Cartoons|Best served with cereal.
+- Nothing, I was outside|Grass stains as proof.
+- Whatever was on|The remote was in charge.
+c In 2007 I sang the American and Canadian national anthems at a Stanley Cup Finals ice hockey game.
+c In 1999 I played God in the comedy film Dogma.
+c One of my albums became a stage musical. On Broadway it won two Tony Awards.
+c My singles include "You Oughta Know", "Hand in My Pocket" and "Ironic".
+# radiohead|Radiohead|90s|1992|England|g
+a Thom Yorke|Yorke|Greenwood|Jonny|Selway|O'Brien
+w A band. There are five of us.
+f We formed in Abingdon, Oxfordshire, in England.
+d Our first EP came out in May 1992.
+c At school we called ourselves On a Friday, because that was our usual rehearsal day.
+? What is your Friday ritual?
+- Pizza|The most reliable plan in the week.
+- Going out|Friday approves of the shoes.
+- Early to bed|The bold choice. The pillow agrees.
+c We once went to a 15th century mansion near Bath to record, not to a studio.
+c In 2007 we put a new album on our website as a download. People could pay any amount, even nothing.
+c BBC Radio 1 blacklisted our debut single as too depressing. It became a worldwide hit.
+c Our singles include "Creep", "Karma Police" and "No Surprises".
+# cranberries|The Cranberries|90s|1992|Ireland|g
+a Cranberries|Cranberry|O'Riordan|Dolores|Hogan|Lawler
+w A band. There were four of us.
+f We formed in Limerick, Ireland.
+d Our first single came out in the UK in 1992.
+c We released an early EP on tape, with only 300 copies. Local record shops sold out within a few days.
+? What do you always buy before it sells out?
+- Fresh bread|The bakery knows your footsteps.
+- Shoes|Your cupboard is already full of boxes.
+- Nothing, I'm too late|The empty shelf sends its regards.
+c In 1998 we played three songs at the Nobel Peace Prize Concert in Oslo.
+c One of our music videos was the first by an Irish band to reach one billion views on YouTube.
+c Our songs include "Dreams", "Linger" and "Zombie".
+# ratm|Rage Against the Machine|90s|1992|the US|g
+a RATM|Rage|Zack|de la Rocha|Morello|Commerford|Wilk
+w A band. There were four of us.
+f We formed in Los Angeles, in the US.
+d Our first album came out in November 1992.
+c Before our first album, we put twelve songs on a cassette and released it ourselves.
+? Did you ever make a mixtape or playlist?
+- Yes, for road trips|The passenger seat DJ has arrived.
+- Yes, for cleaning|The vacuum has never moved so fast.
+- No, I press shuffle|Living dangerously, one skip at a time.
+c Our song "Wake Up" is on the soundtrack of the 1999 film The Matrix.
+c Two of our albums, from 1996 and 1999, went to number one in the US.
+c We had the UK Christmas number one in 2009, with a record first week for downloads.
+c Our songs include "Bulls on Parade", "Guerrilla Radio" and "Killing in the Name".
+# nodoubt|No Doubt|90s|1992|the US|g
+a Gwen|Stefani|Kanal|Dumont|Adrian Young
+w A band. There are four of us.
+f We formed in Anaheim, California, in the US.
+d Our first album came out in 1992.
+c The idea for our band came up in a chat at a Dairy Queen in 1986.
+? Pick your ice cream.
+- Chocolate|The classic. No notes.
+- Something fruity|Practically a salad.
+- Three scoops, no cone|Structurally risky. Respect.
+c We recorded most of our 2001 album in Jamaica.
+c We played the Super Bowl halftime show in January 2003.
+c One of our songs spent 16 weeks at number one on the Billboard Hot 100 Airplay chart, a record then.
+c Our songs include "Just a Girl", "Don't Speak" and "Hella Good".
+# oasis|Oasis|90s|1994|England|g|Oasis_(band)
+a Gallagher|Liam|Noel|Bonehead|Arthurs
+w A band.
+f We formed in Manchester, England.
+d Our first single came out in April 1994.
+c We played our first gig on 14 August 1991 at the Boardwalk club.
+c One of our albums became the fastest selling in UK chart history, with 696,000 copies in its first week.
+c About 2.5 million people applied for tickets to our two nights at Knebworth in 1996.
+? How long would you wait for a ticket?
+- All night|Bring a chair and a big flask.
+- Ten minutes|The queue barely noticed you.
+- I'd listen from outside|Free sound, fresh air. Clever.
+c In 2010 we won the Brit Award for Best British Album of the Last 30 Years.
+c Our singles include "Live Forever", "Wonderwall" and "Don't Look Back in Anger".
+# weezer|Weezer|90s|1994|the US|g
+a Rivers|Cuomo|Brian Bell|Shriner|Patrick Wilson
+w A band. There are four of us.
+f We formed in Los Angeles, in the US.
+d Our first album came out in May 1994.
+c In 2012 we headlined our own four day music cruise from Miami to Cozumel.
+c In 2022 we announced four releases based on the four seasons.
+? Which season is yours?
+- Summer|Sunscreen and ice cream, in that order.
+- Winter|Two blankets and a hot drink, please.
+- Autumn|Crunchy leaves are free entertainment.
+c Some of our albums are known by their colours: Blue, Green, Red, Teal and Black.
+c One of our music videos puts us inside footage from the 1970s sitcom Happy Days.
+c Our singles include "Say It Ain't So", "Island in the Sun" and "Pork and Beans".
+# foofighters|Foo Fighters|90s|1995|the US|g
+a Foo|Foos|Grohl|Dave|Hawkins|Mendel|Smear|Shiflett|Dee Gees
+w A band.
+f We formed in Seattle, in the US.
+d Our first single came out in June 1995.
+c For one album we wrote and recorded eight songs in eight studios in eight American cities.
+c We recorded one album in a garage, using only analog equipment.
+? What is in your garage or cupboard?
+- Boxes I never open|Mystery boxes. Leave them for the finale.
+- A bike|It dreams of better weather.
+- Total chaos|Somewhere in there is the good tape.
+c In 2022 we released a comedy horror film called Studio 666.
+c Our name comes from a World War II term for unidentified flying objects.
+c Our singles include "Everlong", "My Hero" and "Learn to Fly".
+# thewhitestripes|The White Stripes|2000s|1998|the US|g
+a White|Stripes|Jack|Meg|Jack White|Meg White
+w A duo. There were two of us.
+f We formed in Detroit, Michigan, in the US, in 1997.
+d Our first single came out in February 1998.
+c We played our first concert on Bastille Day 1997, at the Gold Dollar bar in Detroit. We had no name yet.
+c On a tour of Canada we played in a bowling alley, a youth center and a Winnipeg Transit bus.
+? What do you do on a long bus ride?
+- Stare out of the window|Main character, row seven.
+- Sleep|Next stop: three stops too far.
+- Read|Chapter two, then a pothole.
+c We once played a show in St. John's, Newfoundland, that was only one note long.
+c We used just three colors in nearly all of our professional work. The inspiration came from peppermint candy.
+? What sweet did you love as a child?
+- Chocolate|Gone before anyone could count.
+- Sour ones|That face was worth it.
+- Peppermints|Sweet tooth, fresh breath, smart move.
+c "Seven Nation Army" won a Grammy for Best Rock Song and became a sports anthem.
+# muse|Muse|2000s|1999|England|g|Muse_(band)
+a Bellamy|Matt Bellamy|Dominic Howard|Wolstenholme|Rocket Baby Dolls
+w A band. There are three of us.
+f We formed in Teignmouth, Devon, in England, in 1994.
+d Our first album came out in 1999.
+c In 1994 we won a local battle of the bands. We smashed our equipment in the process.
+? What did you last break by accident?
+- A glass|It had a good run.
+- My phone screen|Now with free spider web pattern.
+- Nothing, I'm careful|The vases sleep well tonight.
+c We liked our new name because it was short and we thought it looked good on a poster.
+? What hangs on your bedroom wall?
+- Posters|Held up by hope and old tape.
+- A mirror|The view changes every morning.
+- Nothing at all|Minimalism, or a missing nail.
+c We became the first act to sell out the newly rebuilt Wembley Stadium, with two dates there in June 2007.
+c Our song "Survival" was the official song of the London 2012 Summer Olympics.
+c "Time Is Running Out" was our first top ten hit. In 2006 we released "Supermassive Black Hole".
+# coldplay|Coldplay|2000s|2000|England|g
+p ColdplayWembley120925 (cropped).jpg|Raph_PH|CC BY 4.0
+w A band. Four of us are on stage.
+f We formed in London, England.
+d We got together in 1997. Our first album came out in July 2000.
+c We used to be called Big Fat Noises. And Starfish.
+? Which name would you have kept?
+- Big Fat Noises|The posters would have been wonderful.
+- Starfish|Calm, salty, five arms. Good for a drummer.
+- Neither|Sensible. The new one worked out fine.
+c Glowing wristbands at concerts? We were the first artists to use them in our shows.
+? Lights in the crowd: magic or distracting?
+- Magic|Fifty thousand little lights. Hard to argue.
+- Distracting|Fair. Eyes on the stage.
+- I want to keep the wristband|It'll live in a drawer forever.
+c We've headlined Glastonbury five times. That's the record.
+? Would you camp at a festival?
+- Yes, mud and all|Boots on. You're ready.
+- Only with a real bed|So, a hotel. That's allowed.
+- I'd watch from home|Dry socks, great sound. No shame.
+c "Yellow" and "Viva la Vida" are ours.
+# linkinpark|Linkin Park|2000s|2000|the US|g
+a Linkin|Chester|Bennington|Shinoda|Emily Armstrong|Joe Hahn|Brad Delson
+w A band.
+f We formed in Agoura Hills, California, in the US, in 1996.
+d Our first album came out on October 24, 2000.
+c One of our EPs became the second ever EP to top the Billboard 200.
+c We once released a game for iOS called 8-Bit Rebellion!
+? What kind of games do you play?
+- Puzzles|One more level, said at midnight.
+- Racing games|The walls took some damage.
+- Only board games|The dice demand a recount.
+c We changed the spelling of our name so that we could get the internet domain.
+? Do people spell your name right?
+- Never|The coffee cup tells the story.
+- Always|A quiet daily miracle.
+- I stopped checking|Any letters will do at this point.
+c We became the first rock band to get more than one billion YouTube views.
+c "In the End" peaked at number 2 on the Billboard Hot 100, and "Crawling" won us a Grammy for Best Hard Rock Performance.
+# gorillaz|Gorillaz|2000s|2000|England|g
+a Gorilla|Albarn|Damon Albarn|Hewlett|Jamie Hewlett|2-D|Murdoc|Noodle|Russel
+w A band. There are four of us.
+f We are English, and we formed in 1998.
+d Our first EP came out on 27 November 2000.
+c The first song we recorded was "Ghost Train".
+? Haunted house or roller coaster?
+- Haunted house|The skeleton asked for a selfie.
+- Roller coaster|Hands up, hat gone.
+- The candy floss stand|Sticky, sweet and very safe.
+c Our first Demon Dayz Festival was held on 10 June 2017 at the Dreamland Margate theme park.
+c We made a web series called Song Machine, releasing one new song a month.
+? What do you do every single month?
+- Tidy my room|The dust marks its calendar.
+- Forget a bill|The reminder letter says hello.
+- Try a new recipe|The smoke alarm gives feedback.
+c One December we played two virtual shows, one in Times Square and one in Piccadilly Circus.
+c We won a Grammy for "Feel Good Inc.". Our first album was powered by the success of our single "Clint Eastwood".
+# thestrokes|The Strokes|2000s|2001|the US|g
+a Strokes|Julian|Casablancas|Hammond|Valensi|Moretti|Fraiture
+w A band.
+f We formed in New York City, in the US, in 1998.
+d Our first EP came out in early 2001.
+c We played our first show on September 14, 1999, at The Spiral.
+c In June 2010 we played a secret show in London under the name Venison, to a crowd of just 487.
+? Are you good at keeping secrets?
+- Like a vault|Even the vault is impressed.
+- For about an hour|A strong and secret hour.
+- What secret?|Perfect answer. Case closed.
+c The North American version of our first album swapped its cover for a photo of particle collisions.
+? Were you any good at science in school?
+- Top of the class|The test tubes salute you.
+- I liked the explosions|The ceiling still has a mark.
+- I drew in my notebook|Fine art, filed under physics.
+c Our album The New Abnormal won Best Rock Album at the 63rd Grammy Awards.
+c In 2009 NME named Is This It the greatest album of the decade. "12:51" was the first single from our next album, Room on Fire.
+# mychemicalromance|My Chemical Romance|2000s|2002|the US|g
+a MCR|Chemical|Romance|Gerard|Gerard Way|Mikey|Mikey Way|Iero|Frank Iero|Ray Toro
+w A band.
+f We formed in New Jersey, in the US.
+d Our first album came out in 2002.
+c We recorded a song for the end credits of the 2009 film Watchmen.
+? Do you stay for the end credits?
+- Always|Every name gets its audience.
+- Only for extra scenes|Patience, popcorn, payoff.
+- I'm already at the exit|First to the car park again.
+c One of our albums set the record for the longest wait between its Billboard 200 debut and reaching number one.
+? How patient are you?
+- Very patient|A rare skill. Take your time.
+- Is this done yet?|Nearly. Almost. Soon.
+- Only for food|The oven light sees you there.
+c We announced our reunion in October 2019. The show in Los Angeles that December sold out almost immediately.
+c Our fourth studio album, from 2010, is Danger Days: The True Lives of the Fabulous Killjoys.
+c "Welcome to the Black Parade" became our first UK number one in October 2006. "Famous Last Words" came out in January 2007.
+# thekillers|The Killers|2000s|2003|the US|g
+a Killers|Killer|Brandon|Flowers|Brandon Flowers|Vannucci|Keuning|Stoermer
+w A band.
+f We formed in Las Vegas, Nevada, in the US, in 2001.
+d We released a single in the UK on September 29, 2003. Our first album followed in 2004.
+c Our name comes from a fictional band in a music video.
+c In 2006 we began to release Christmas songs and videos every year for the charity Product Red.
+? When do you put up decorations?
+- In November|The tinsel could not wait.
+- Christmas Eve|Cutting it fine, with glitter.
+- They never came down|Festive in July. Respect.
+c We played on the White House South Lawn on July 4, 2010.
+? What would you do with a huge garden?
+- Grow vegetables|The rabbits have booked a table.
+- Nap on the grass|The ants request a meeting.
+- Pave it|Zero mowing, maximum chalk art.
+c Our album Hot Fuss spent 173 weeks on the UK Albums chart, more than any other album that decade.
+c Our songs include "When You Were Young", "Human" and "Mr. Brightside".
+# arcticmonkeys|Arctic Monkeys|2000s|2005|England|g
+a Arctic|Monkeys|Alex Turner|Turner|Helders|Matt Helders|Jamie Cook|Nick O'Malley|Andy Nicholson
+w A band.
+f We formed in Sheffield, England, in 2002.
+d Our first EP came out in May 2005.
+c We played our first gig on 13 June 2003 at The Grapes in Sheffield.
+c We once released a very limited run of 250 vinyls under a pseudonym.
+? What would your secret name be?
+- Captain Pancake|Feared at every breakfast table.
+- Agent Nobody|Never heard of you. Well done.
+- Just my name backwards|Unbreakable code, for a minute.
+c We burned our early songs onto CDs and gave them away at gigs. Fans were soon sharing the files.
+c Our first album became the fastest-selling debut album in UK chart history, with 363,735 copies sold in its first week.
+c "I Bet You Look Good on the Dancefloor" went straight to number 1 in the UK. "Do I Wanna Know?" is ours too.
+? How do you dance at a party?
+- Badly, but happily|The best kind of dancing.
+- I guard the snacks|Somebody has to protect the crisps.
+- Like nobody is watching|Everybody is watching. Carry on.
