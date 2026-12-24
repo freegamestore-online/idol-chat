@@ -1,5 +1,5 @@
 {
-  "name": "@APPNAME/web",
+  "name": "@idol-chat/web",
   "private": true,
   "type": "module",
   "scripts": {

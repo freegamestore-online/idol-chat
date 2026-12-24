@@ -35,9 +35,9 @@ export default defineConfig({
         ],
       },
       manifest: {
-        name: "APPNAME",
-        short_name: "APPNAME",
-        description: "APPNAME — free forever",
+        name: "Idol Chat",
+        short_name: "Idol Chat",
+        description: "Idol Chat — free forever",
         start_url: "/",
         display: "standalone",
         background_color: "#ffffff",
