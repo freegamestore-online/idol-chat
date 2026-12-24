@@ -11,9 +11,20 @@ export default defineConfig({
     VitePWA({
       registerType: "autoUpdate",
       workbox: {
-        globPatterns: ["**/*.{js,css,html,png,svg,ico,woff2,wasm,json}"],
+        globPatterns: ["**/*.{js,css,html,png,svg,ico,woff2,json}"],
+        // The star photos are kept once they have been seen, not all up front.
+        globIgnores: ["photos/**"],
         maximumFileSizeToCacheInBytes: 10 * 1024 * 1024,
         runtimeCaching: [
+          {
+            urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith("/photos/"),
+            handler: "CacheFirst",
+            options: {
+              cacheName: "star-photos",
+              expiration: { maxEntries: 60, maxAgeSeconds: 60 * 60 * 24 * 90 },
+              cacheableResponse: { statuses: [200] },
+            },
+          },
           {
             urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
             handler: "CacheFirst",
@@ -37,11 +48,11 @@ export default defineConfig({
       manifest: {
         name: "Idol Chat",
         short_name: "Idol Chat",
-        description: "Idol Chat — free forever",
+        description: "Pick a style, chat with a mystery idol, collect true clues and guess who's texting.",
         start_url: "/",
         display: "standalone",
         background_color: "#ffffff",
-        theme_color: "#2563eb",
+        theme_color: "#be185d",
         orientation: "any",
         icons: [
           { src: "/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any maskable" },

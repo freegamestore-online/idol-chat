@@ -6,3 +6,6 @@ dist
 
 # TypeScript incremental build cache
 *.tsbuildinfo
+
+# Star photos, fetched at build time
+web/public/photos

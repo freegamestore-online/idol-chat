@@ -1,53 +1,35 @@
-# Grid Game Template
+# Idol Chat
 
-A free game on FreeGameStore.
+A free guessing game on FreeGameStore: players pick a style and era, chat with mystery idols and guess who they are.
 
-- Subdomain: `Idol Chat.freegamestore.online`
-- Dev: `pnpm install && pnpm dev`
-- Build: `pnpm build`
-- Deploy: `git push origin main` (auto-deploys to R2 via GitHub Actions)
+- Subdomain: `idol-chat.freegamestore.online`
+- Dev: `pnpm install`, then `pnpm dev` in `web`
+- Test and build: `pnpm test` and `pnpm build` in `web`
+- Deploy: a push to `main` goes live by itself through GitHub Actions
 
 Free, MIT-licensed, no tracking. For platform conventions, read
 https://freegamestore.online/skills.md
 before writing or changing anything.
 
----
+## Content rules
+- Each chat is a "Who am I?" quiz. What the mystery idol says about themselves is only ever a checked fact worded as a clue: no invented opinions, feelings, plans, romance or quotes.
+- The label that this is a game and not the real star stays in the inbox and in every chat.
+- Nothing on the page may give the name away before the reveal: no title, picture, label, alt text or file name.
+- Groups say "we", soloists say "I", and small talk in `lines.ts` says neither.
+- Facts about stars are public career or fun facts, each checked against its source. No rumours, dating, health or private matters.
+- Photos need an open licence, with author and licence on the star's `p` line in the library. A star without one gets a drawn card.
+- No AI at play time: every message is written in advance.
 
-## Template Purpose
-This template is for building grid-based games such as:
-- 2048
-- Minesweeper
-- Sudoku
-- Wordle
-- Connect Four
-- Tic-Tac-Toe
-- Match-3 puzzles
-
-## Architecture
-- `web/src/hooks/useGrid.ts` — Reusable grid state hook (rows, cols, cell operations)
-- `web/src/hooks/useHighScore.ts` — localStorage-backed high score persistence
-- `web/src/components/GameGrid.tsx` — Reusable CSS Grid renderer with touch + click support
-- `web/src/App.tsx` — Demo match-3 game showing all features in action
-
-## Grid Rendering
-- Uses CSS Grid (not canvas) for accessibility and styling flexibility
-- Responsive sizing via CSS clamp()
-- Touch + click support on all cells
-- Smooth CSS transitions (200ms ease for moves, 300ms scale for clears)
-- CSS variables for theming (dark mode compatible)
-
-## Visual Defaults
-- Cells: rounded corners (0.5rem), subtle shadows, gradient fills
-- Colors: vibrant but tasteful palette for cell values
-- Score display with Fraunces font
-- Glass-effect score panel
-- Dark mode via prefers-color-scheme (no toggle)
+## Where things are
+- `web/src/content/library`: the stars and their clues, one file per style, each clue with the Wikipedia article it was checked against. `parse.ts` has the format, `styles.ts` the styles and eras
+- `web/src/content`: small talk (`lines.ts`), questions to the player
+- `web/src/game/engine.ts`: picks what comes next and remembers what the player said
+- `web/src/game/save.ts`: saves chats on the device
+- `web/src/ui`: style picker, inbox, conversation, guess picker, scrapbook
+- `web/scripts/get-photos.mjs`: copies the photos from Wikimedia Commons at build time, since the live page can't load them from there
+- `web/scripts/make-icons.mjs`: draws the app icons
 
 ## Styling
-- Tailwind 4 on tokens (ADR-001): `bg-panel`, `bg-paper`, `text-ink`, `text-muted`, `border-line`, `text-accent`, `text-danger`.
-- `index.css` holds tokens, `@source`, `@theme inline` and base rules only. No feature classes.
+- Tailwind 4 on tokens. `index.css` holds tokens and base rules only, no feature classes.
 - No inline `style={{}}` unless the value is computed at runtime; comment it `dynamic`.
-- Floating UI (menus, dialogs, results) uses an opaque surface: `bg-panel`.
-- Never inject CSS from JS. Canvas/WebGL drawing is exempt.
-- `--bg` stays only for the brand-tokens check. Don't use `--surface`, `--border`, `--glass`, `--dock`, `--error`.
 - `pnpm build` runs `scripts/check-styling.mjs` and fails on a regression.

@@ -15,8 +15,17 @@
   --color-success: var(--success);
   --color-warning: var(--warning);
   --color-danger: var(--danger);
+  --color-bubble: var(--bubble);
+  --color-tint: var(--tint);
+  --color-chat: var(--chat);
+  --color-theirs: var(--theirs);
   --font-display: "Fraunces", serif;
 }
+
+/* A phone on its side: the replies sit beside the chat. */
+@custom-variant side (@media (max-height: 480px) and (min-width: 540px));
+/* Room for the chat list and the chat together. */
+@custom-variant wide (@media (min-width: 768px) and (min-height: 481px));
 
 /* Fonts loaded via <link> in index.html (Manrope + Fraunces from Google Fonts) */
 
@@ -36,7 +45,13 @@
   --danger: #dc2626;
 
   /* Accent */
-  --accent: #2563eb;
+  --accent: #be185d;
+  /* The player's own messages, with white text in both themes */
+  --bubble: #be185d;
+  /* Reply buttons, the chat's background and the idol's messages */
+  --tint: #fce7f1;
+  --chat: #f5edf1;
+  --theirs: #ffffff;
 
   /* Fonts */
   font-family: "Manrope", system-ui, sans-serif;
@@ -55,6 +70,11 @@
     --success: #22c55e;
     --warning: #fbbf24;
     --danger: #ef4444;
+
+    --accent: #f472b6;
+    --tint: #3a1328;
+    --chat: #0b090a;
+    --theirs: #29252a;
   }
 }
 
@@ -62,6 +82,14 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
+}
+
+/* The store's shell keeps clear of the home bar only. From the home screen the page also runs under the status bar,
+   and on its side under the notch, so the frame keeps clear of those too. */
+#root > .fixed {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
 }
 
 /* Mobile app frame: keep browser zoom and page overflow out of app gestures. */

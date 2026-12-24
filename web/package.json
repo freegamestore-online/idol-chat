@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/check-styling.mjs && tsc -b && vite build",
+    "build": "node scripts/make-icons.mjs && node scripts/get-photos.mjs && node scripts/check-styling.mjs && tsc -b && vite build",
     "preview": "vite preview",
     "check:styling": "node scripts/check-styling.mjs",
     "test": "vitest run"
